@@ -2,7 +2,7 @@ Welcome to the CBC MILP Solver
 Version: 2.10.3 
 Build Date: Dec 15 2019 
 
-command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/8fa27b3f467844038ace7e5c7ed13a63-pulp.mps -sec 900 -randomSeed 42 -randomCbcSeed 42 -ratio 0.005 -threads 1 -timeMode elapsed -branch -printingOptions all -solution /tmp/8fa27b3f467844038ace7e5c7ed13a63-pulp.sol (default strategy 1)
+command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/bc17408aa83444bd923dae8474a58509-pulp.mps -sec 900 -randomSeed 42 -randomCbcSeed 42 -ratio 0.005 -threads 1 -timeMode elapsed -branch -printingOptions all -solution /tmp/bc17408aa83444bd923dae8474a58509-pulp.sol (default strategy 1)
 At line 2 NAME          MODEL
 At line 3 ROWS
 At line 1482 COLUMNS
@@ -36,7 +36,7 @@ Cbc0038I Relaxing continuous gives 1.66481e+09
 Cbc0038I Before mini branch and bound, 835 integers at bound fixed and 107 continuous
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 738 rows 562 columns - 1 fixed gives 699, 533 - still too large
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 669 rows 517 columns
-Cbc0038I Mini branch and bound improved solution from 1.66481e+09 to 9.43421e+08 (2.20 seconds)
+Cbc0038I Mini branch and bound improved solution from 1.66481e+09 to 9.43421e+08 (2.35 seconds)
 Cbc0038I Freeing continuous variables gives a solution of 9.3522e+08
 Cbc0038I Round again with cutoff of 9.23822e+08
 Cbc0038I Pass   2: suminf.   21.70131 (183) obj. 9.23822e+08 iterations 332
@@ -52,7 +52,7 @@ Cbc0038I Relaxing continuous gives 9.23808e+08
 Cbc0038I Before mini branch and bound, 771 integers at bound fixed and 150 continuous
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 702 rows 600 columns - 1 fixed gives 661, 562 - ok now
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 625 rows 542 columns
-Cbc0038I Mini branch and bound improved solution from 9.23808e+08 to 8.43099e+08 (5.02 seconds)
+Cbc0038I Mini branch and bound improved solution from 9.23808e+08 to 8.43099e+08 (4.11 seconds)
 Cbc0038I Freeing continuous variables gives a solution of 8.43099e+08
 Cbc0038I Round again with cutoff of 8.38728e+08
 Cbc0038I Pass  10: suminf.   29.80829 (245) obj. 8.38728e+08 iterations 135
@@ -77,7 +77,7 @@ Cbc0038I Solution found of 8.38728e+08
 Cbc0038I Relaxing continuous gives 8.38476e+08
 Cbc0038I Before mini branch and bound, 731 integers at bound fixed and 216 continuous
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 590 rows 541 columns
-Cbc0038I Mini branch and bound did not improve solution (7.97 seconds)
+Cbc0038I Mini branch and bound did not improve solution (6.70 seconds)
 Cbc0038I Freeing continuous variables gives a solution of 8.38476e+08
 Cbc0038I Round again with cutoff of 8.33306e+08
 Cbc0038I Pass  28: suminf.   30.76483 (259) obj. 8.33306e+08 iterations 41
@@ -101,7 +101,7 @@ Cbc0038I Solution found of 8.33306e+08
 Cbc0038I Relaxing continuous gives 8.32933e+08
 Cbc0038I Before mini branch and bound, 737 integers at bound fixed and 226 continuous
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 570 rows 513 columns
-Cbc0038I Mini branch and bound did not improve solution (9.77 seconds)
+Cbc0038I Mini branch and bound did not improve solution (8.28 seconds)
 Cbc0038I Round again with cutoff of 8.29425e+08
 Cbc0038I Pass  45: suminf.   31.57957 (261) obj. 8.29425e+08 iterations 19
 Cbc0038I Pass  46: suminf.   24.34560 (234) obj. 8.29425e+08 iterations 171
@@ -128,7 +128,7 @@ Cbc0038I Solution found of 8.29425e+08
 Cbc0038I Relaxing continuous gives 8.28973e+08
 Cbc0038I Before mini branch and bound, 738 integers at bound fixed and 241 continuous
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 539 rows 484 columns
-Cbc0038I Mini branch and bound improved solution from 8.28973e+08 to 8.28205e+08 (11.41 seconds)
+Cbc0038I Mini branch and bound improved solution from 8.28973e+08 to 8.28205e+08 (10.27 seconds)
 Cbc0038I Round again with cutoff of 8.2542e+08
 Cbc0038I Pass  66: suminf.   32.64505 (273) obj. 8.2542e+08 iterations 46
 Cbc0038I Pass  67: suminf.   28.87745 (253) obj. 8.2542e+08 iterations 101
@@ -163,36 +163,36 @@ Cbc0038I Pass  95: suminf.   13.13532 (231) obj. 8.2542e+08 iterations 38
 Cbc0038I No solution found this major pass
 Cbc0038I Before mini branch and bound, 671 integers at bound fixed and 255 continuous
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 528 rows 538 columns
-Cbc0038I Mini branch and bound improved solution from 8.28205e+08 to 8.27786e+08 (13.14 seconds)
-Cbc0038I After 13.14 seconds - Feasibility pump exiting with objective of 8.27786e+08 - took 7.16 seconds
-Cbc0012I Integer solution of 8.2778602e+08 found by feasibility pump after 0 iterations and 0 nodes (13.15 seconds)
+Cbc0038I Mini branch and bound improved solution from 8.28205e+08 to 8.27786e+08 (11.48 seconds)
+Cbc0038I After 11.49 seconds - Feasibility pump exiting with objective of 8.27786e+08 - took 7.27 seconds
+Cbc0012I Integer solution of 8.2778602e+08 found by feasibility pump after 0 iterations and 0 nodes (11.49 seconds)
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 818 rows 696 columns - 38 fixed gives 725, 615 - still too large
 Cbc0038I Full problem 1101 rows 1634 columns, reduced to 701 rows 603 columns - too large
-Cbc0012I Integer solution of 8.2777331e+08 found by DiveCoefficient after 790 iterations and 0 nodes (13.67 seconds)
+Cbc0012I Integer solution of 8.2777331e+08 found by DiveCoefficient after 790 iterations and 0 nodes (12.35 seconds)
 Cbc0031I 169 added rows had average density of 11.668639
 Cbc0013I At root node, 169 cuts changed objective from 8.2124067e+08 to 8.2716573e+08 in 9 passes
-Cbc0014I Cut generator 0 (Probing) - 91 row cuts average 2.0 elements, 80 column cuts (236 active)  in 0.117 seconds - new frequency is 1
-Cbc0014I Cut generator 1 (Gomory) - 216 row cuts average 18.3 elements, 0 column cuts (0 active)  in 0.030 seconds - new frequency is 1
-Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.013 seconds - new frequency is -100
-Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.001 seconds - new frequency is -100
-Cbc0014I Cut generator 4 (MixedIntegerRounding2) - 160 row cuts average 3.6 elements, 0 column cuts (0 active)  in 0.010 seconds - new frequency is 1
-Cbc0014I Cut generator 5 (FlowCover) - 92 row cuts average 3.0 elements, 0 column cuts (0 active)  in 0.008 seconds - new frequency is 1
-Cbc0014I Cut generator 6 (TwoMirCuts) - 557 row cuts average 96.2 elements, 0 column cuts (0 active)  in 0.059 seconds - new frequency is 1
-Cbc0014I Cut generator 7 (ZeroHalf) - 1 row cuts average 49.0 elements, 0 column cuts (0 active)  in 0.009 seconds - new frequency is -100
-Cbc0030I Thread 0 used 0 times,  waiting to start 0.0028469563, 0 cpu time, 0 locks, 0 locked, 0 waiting for locks
-Cbc0030I Main thread 0 waiting for threads,  1 locks, 5.9604645e-06 locked, 0 waiting for locks
+Cbc0014I Cut generator 0 (Probing) - 91 row cuts average 2.0 elements, 80 column cuts (236 active)  in 0.201 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 216 row cuts average 18.3 elements, 0 column cuts (0 active)  in 0.045 seconds - new frequency is 1
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.024 seconds - new frequency is -100
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.002 seconds - new frequency is -100
+Cbc0014I Cut generator 4 (MixedIntegerRounding2) - 160 row cuts average 3.6 elements, 0 column cuts (0 active)  in 0.015 seconds - new frequency is 1
+Cbc0014I Cut generator 5 (FlowCover) - 92 row cuts average 3.0 elements, 0 column cuts (0 active)  in 0.013 seconds - new frequency is 1
+Cbc0014I Cut generator 6 (TwoMirCuts) - 557 row cuts average 96.2 elements, 0 column cuts (0 active)  in 0.096 seconds - new frequency is 1
+Cbc0014I Cut generator 7 (ZeroHalf) - 1 row cuts average 49.0 elements, 0 column cuts (0 active)  in 0.015 seconds - new frequency is -100
+Cbc0030I Thread 0 used 0 times,  waiting to start 0.0038290024, 0 cpu time, 0 locks, 0 locked, 0 waiting for locks
+Cbc0030I Main thread 0 waiting for threads,  1 locks, 5.9604645e-06 locked, 9.5367432e-07 waiting for locks
 Cbc0011I Exiting as integer gap of 607583.88 less than 1e-10 or 0.5%
-Cbc0001I Search completed - best objective 827773313.7514449, took 790 iterations and 0 nodes (13.69 seconds)
+Cbc0001I Search completed - best objective 827773313.7514449, took 790 iterations and 0 nodes (12.38 seconds)
 Cbc0035I Maximum depth 0, 0 variables fixed on reduced cost
 Cuts at root node changed objective from 8.21241e+08 to 8.27166e+08
-Probing was tried 18 times and created 262 cuts of which 312 were active after adding rounds of cuts (0.235 seconds)
-Gomory was tried 18 times and created 432 cuts of which 0 were active after adding rounds of cuts (0.059 seconds)
-Knapsack was tried 18 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.026 seconds)
-Clique was tried 18 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.002 seconds)
-MixedIntegerRounding2 was tried 18 times and created 320 cuts of which 0 were active after adding rounds of cuts (0.019 seconds)
-FlowCover was tried 18 times and created 184 cuts of which 0 were active after adding rounds of cuts (0.017 seconds)
-TwoMirCuts was tried 18 times and created 1114 cuts of which 0 were active after adding rounds of cuts (0.119 seconds)
-ZeroHalf was tried 2 times and created 2 cuts of which 0 were active after adding rounds of cuts (0.018 seconds)
+Probing was tried 18 times and created 262 cuts of which 312 were active after adding rounds of cuts (0.402 seconds)
+Gomory was tried 18 times and created 432 cuts of which 0 were active after adding rounds of cuts (0.090 seconds)
+Knapsack was tried 18 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.047 seconds)
+Clique was tried 18 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.003 seconds)
+MixedIntegerRounding2 was tried 18 times and created 320 cuts of which 0 were active after adding rounds of cuts (0.031 seconds)
+FlowCover was tried 18 times and created 184 cuts of which 0 were active after adding rounds of cuts (0.027 seconds)
+TwoMirCuts was tried 18 times and created 1114 cuts of which 0 were active after adding rounds of cuts (0.193 seconds)
+ZeroHalf was tried 2 times and created 2 cuts of which 0 were active after adding rounds of cuts (0.031 seconds)
 
 Result - Optimal solution found (within gap tolerance)
 
@@ -201,9 +201,9 @@ Lower bound:                    827165729.876
 Gap:                            0.00
 Enumerated nodes:               0
 Total iterations:               790
-Time (CPU seconds):             8.19
-Time (Wallclock seconds):       13.73
+Time (CPU seconds):             8.63
+Time (Wallclock seconds):       12.43
 
 Option for printingOptions changed from normal to all
-Total time (CPU seconds):       8.20   (Wallclock seconds):       13.75
+Total time (CPU seconds):       8.65   (Wallclock seconds):       12.45
 
