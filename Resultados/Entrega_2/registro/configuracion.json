@@ -1,0 +1,23 @@
+{
+  "python": "3.13.18",
+  "pulp": "2.9.0",
+  "cbc": "2.10.3",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "matplotlib": "3.10.0",
+  "revision": "abcc58420776bcce18b5bd094cda3b04e877854f",
+  "semilla": 42,
+  "limite_s": 900,
+  "gap": 0.005,
+  "hilos": 1,
+  "semana_0_regular": 55.0,
+  "afectar_semana_0": true,
+  "tarifa_L1": "tarifa L2",
+  "horas_cambio_formato": {
+    "L1": 0.4,
+    "L2": 0.6
+  },
+  "costo_cambio_formato": 38000.0,
+  "costo_hora_CIP": 74000.0
+}

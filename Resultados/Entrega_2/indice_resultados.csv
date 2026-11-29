@@ -1,0 +1,46 @@
+﻿Parte,Archivo,Tipo,Contenido
+parte_a,parte_a/A1a_rendimiento_y_costos.csv,tabla,Rendimiento heredado de E1 y costos unitarios por SKU
+parte_a,parte_a/A1b_conciliacion_balance.csv,tabla,Conciliación del balance de inventario y merma
+parte_a,parte_a/A1c_produccion_bruta.csv,tabla,Producción bruta q_it (cajas)
+parte_a,parte_a/A1d_demanda_pronosticada.csv,tabla,Demanda pronosticada d_it (cajas)
+parte_a,parte_a/A1e_inventario_final.csv,tabla,Inventario final I_it (cajas vendibles)
+parte_a,parte_a/A1f_backlog.csv,tabla,Backlog B_it (cajas)
+parte_a,parte_a/A1g_deficit_stock_seguridad.csv,tabla,Déficit de stock de seguridad E_it (cajas)
+parte_a,parte_a/A2a_preparaciones.csv,tabla,Preparaciones y_it (1 = se produce el SKU)
+parte_a,parte_a/A2b_cota_M.csv,tabla,Cota M_it por SKU y semana (cajas brutas)
+parte_a,parte_a/A3a_utilizacion_semanal.csv,tabla,Horas de envasado y de mezcla por semana
+parte_a,parte_a/A3b_mezcla_litros.csv,tabla,Mezcla en litros con sobrellenado de E1
+parte_a,parte_a/A4_stock_seguridad.csv,tabla,Stock de seguridad SS = z·σ_PP por SKU
+parte_a,parte_a/A5_horas_extra.csv,tabla,Horas extra usadas frente al límite y su costo
+parte_a,parte_a/A6_lote_minimo.csv,tabla,Lote mínimo y lead time de jarabe
+parte_a,parte_a/A7a_fin_de_horizonte.csv,tabla,Stock final exigido y su cumplimiento
+parte_a,parte_a/A7b_sin_restriccion_terminal.csv,tabla,Comparación con y sin restricción terminal
+parte_a,parte_a/A8_pedidos_en_firme.csv,tabla,Producción vendible de la semana 12 frente a la cartera firme
+parte_b,parte_b/B1_resolucion_mip.csv,tabla,"Valor objetivo, cota, brecha y tiempo del MIP"
+parte_b,parte_b/B2a_costos_mip_vs_lote_por_lote.csv,tabla,Costos del MIP frente a lote por lote
+parte_b,parte_b/B2b_servicio_mip_vs_lote_por_lote.csv,tabla,"Horas extra, atraso y compromisos: MIP frente a lote por lote"
+parte_b,parte_b/B3_sensibilidad.csv,tabla,"Costo, inventario medio y horas extra por escenario"
+parte_b,parte_b/B4a_costo_desglosado.csv,tabla,Costo total desglosado del plan base
+parte_b,parte_b/B4b_indicadores_servicio.csv,tabla,"Nivel de servicio, inventario medio, rotación y cobertura"
+parte_b,parte_b/B4c_utilizacion_recursos.csv,tabla,Uso medio y máximo de cada recurso y horas extra
+parte_b,parte_b/B4d_horas_extra_por_semana.csv,tabla,Horas extra por semana y recurso
+parte_b,parte_b/B4e_utilizacion_semanal.csv,tabla,Uso (%) y horas extra por semana y recurso
+parte_b,parte_b/B4f_decision_marginal.csv,tabla,"Costos marginales: hora extra, adelantar o atrasar"
+parte_c,parte_c/programa_semana_12.csv,tabla,"SKU, línea y cajas de la semana 12 (14/12/2026)"
+parte_c,parte_c/preparaciones_semana_12.csv,tabla,Horas de CIP y cambio de formato supuestas en la semana 12
+parte_a,parte_a/A3_horas_por_semana.png,figura,Figura A3_horas_por_semana
+parte_a,parte_a/A4_posicion_neta_ss.png,figura,Figura A4_posicion_neta_ss
+parte_a,parte_a/A8_pedidos_firme_semana12.png,figura,Figura A8_pedidos_firme_semana12
+parte_b,parte_b/B3_sensibilidad_costo.png,figura,Figura B3_sensibilidad_costo
+registro,registro/registro_corridas.csv,tabla,"Solver, semilla, límite, estado, objetivo, cota, brecha y tiempo de cada corrida"
+registro,registro/cbc_Base.log,registro,Configuración o log: cbc_Base.log
+registro,registro/cbc_Benchmark_L4L.log,registro,Configuración o log: cbc_Benchmark_L4L.log
+registro,registro/cbc_Mezcla_+10_%.log,registro,Configuración o log: cbc_Mezcla_+10_%.log
+registro,registro/cbc_Mezcla_−10_%.log,registro,Configuración o log: cbc_Mezcla_−10_%.log
+registro,"registro/cbc_Nivel_de_servicio_+0,02.log",registro,"Configuración o log: cbc_Nivel_de_servicio_+0,02.log"
+registro,"registro/cbc_Nivel_de_servicio_−0,02.log",registro,"Configuración o log: cbc_Nivel_de_servicio_−0,02.log"
+registro,"registro/cbc_Penalidad_de_atraso_×0,5.log",registro,"Configuración o log: cbc_Penalidad_de_atraso_×0,5.log"
+registro,registro/cbc_Penalidad_de_atraso_×2.log,registro,Configuración o log: cbc_Penalidad_de_atraso_×2.log
+registro,registro/cbc_Sin_terminal.log,registro,Configuración o log: cbc_Sin_terminal.log
+registro,registro/cbc_reparacion_L4L.log,registro,Configuración o log: cbc_reparacion_L4L.log
+registro,registro/configuracion.json,registro,Configuración o log: configuracion.json

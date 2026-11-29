@@ -1,0 +1,10 @@
+﻿SKU,Lote mínimo L_i (cajas),Mín. q cuando y = 1,Cumple (3),Lead time jarabe (semanas)
+NEC-D05,350.0,1470.1584,True,1
+NEC-D15,600.0,1105.9741,True,1
+NEC-D30,140.0,323.06201,True,1
+CIT-L05,350.0,2117.4347,True,1
+CIT-L15,430.0,1709.2588,True,1
+CIT-L30,70.0,339.00981,True,1
+FUN-B05,550.0,1161.5173,True,1
+FUN-B15,360.0,1419.2021,True,1
+FUN-B30,30.0,68.121702,True,1
