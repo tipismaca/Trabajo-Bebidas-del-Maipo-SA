@@ -1,1 +1,72 @@
+# Resultados — Entrega 2 (Planificación Táctica MILP)
+Actualizado automáticamente desde Colab el `2026-11-30 02:58`.
+## Estructura de carpetas
+- `Parte_A_Formulacion_Base/`: Tablas de balance, merma, cotas $M_{it}$, capacidad de líneas/mezcla, stock de seguridad y condiciones de borde.
+- `Parte_B_Solucion_y_Benchmark/`: Comparación de solvers (CBC, HiGHS, Gurobi), plan óptimo y contraste contra Lote por Lote (L4L).
+- `Parte_C_Sensibilidad_y_Escenarios/`: Análisis de sensibilidad (capacidad de mezcla $\pm 10\%$, nivel de servicio, penalización por atraso y condición $t=0$).
+- `Figuras/`: Gráficos en formato PNG incluidos en el informe.
 
+## Figuras generadas
+- `A1_limites_iniciales.png`
+- `A1_medias_semanales.png`
+- `A1_resumen.png`
+- `A1_trazabilidad_subgrupos.png`
+- `A2_contraste_turno_semana_sku.png`
+- `A2_estabilidad.png`
+- `A2_exclusiones_condicionadas.png`
+- `A2_impacto_rondas.png`
+- `A2_senales_detalle.png`
+- `A3_capacidad_antes_despues.png`
+- `A3_horas_por_semana.png`
+- `A3_normalidad_descriptiva.png`
+- `A3_oiml_descriptiva.png`
+- `A4_inspecciones_trazables.png`
+- `A4_merma_numerica.png`
+- `A4_posicion_neta_ss.png`
+- `A5_bitacora_ventas.png`
+- `A5_sensibilidad_supuestos.png`
+- `A5_sobrellenado_formato_traspaso.png`
+- `A5_sobrellenado_por_sku.png`
+- `A8_pedidos_firme_semana12.png`
+- `B1_bitacora_desarrollo.png`
+- `B1_diagnostico.png`
+- `B2_impacto_censura.png`
+- `B3_escenarios_promocion.png`
+- `B3_seleccion_regresor_por_origen.png`
+- `B3_sensibilidad_costo.png`
+- `B4_auditoria_origenes.png`
+- `B4_metricas_por_horizonte.png`
+- `B4_resumen_modelos.png`
+- `B4_validacion_completa.png`
+- `B5_calibracion_desarrollo.png`
+- `B5_comparacion_jerarquica.png`
+- `B5_ranking.png`
+- `B6_auditoria_prueba.png`
+- `B6_bitacora_final.png`
+- `B6_cobertura_SKU_h.png`
+- `B6_metricas_prueba_h.png`
+- `B6_metricas_solo_observaciones_directas.png`
+- `B6_pronostico_final_SKU.png`
+- `B6_pronostico_jerarquia.png`
+- `B6_prueba_completa.png`
+- `B6_sensibilidad_reconstruccion.png`
+- `XR_Original_L1_0.5.png`
+- `XR_Original_L2_1.5.png`
+- `XR_Original_L2_3.0.png`
+- `XR_Reajuste condicionado_L1_0.5.png`
+- `XR_Reajuste condicionado_L2_1.5.png`
+- `XR_Reajuste condicionado_L2_3.0.png`
+- `carga_referencia.png`
+- `carta_p_por_linea.png`
+- `costo_sobrellenado_sku.png`
+- `merma_por_linea.png`
+- `pareto_causas.png`
+- `pareto_global.png`
+- `pareto_por_linea.png`
+- `pronostico_final.png`
+- `pronostico_sku_horizonte.png`
+- `senales_carta_p.png`
+- `sigma_error_acumulado_lead_time.png`
+- `sigma_error_sku_horizonte.png`
+- `sobrellenado_por_formato.png`
+- `traspaso_entrega2.png`
