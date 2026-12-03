@@ -1,1 +1,34 @@
+# ------------------------------------------------------------------
+# Requerimientos — Trabajo Bebidas del Maipo S.A.
+# Entrega 2: Planificación táctica de producción (MIP) — Codigo/CasodeEstudioE2.ipynb
+#
+# Versiones fijadas según Resultados/Entrega_2/registro/configuracion.json,
+# es decir, las de la corrida que generó los resultados publicados.
+# Python recomendado: 3.13 (resultados obtenidos con Python 3.13.18 en Google Colab).
+#
+# Instalación (idealmente en un entorno virtual nuevo):
+#   python -m venv .venv
+#   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+# ------------------------------------------------------------------
 
+# --- Datos, estadística y gráficos ---
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3            # norm.ppf para el stock de seguridad (A4)
+matplotlib==3.10.0
+ipython                  # display() de tablas en el notebook
+
+# --- Modelamiento y resolución del MIP ---
+pulp==2.9.0              # incluye el solver CBC 2.10.3 (solver del plan base)
+highspy==1.16.0          # solver HiGHS (comparación de solvers en B1)
+gurobipy==14.0.0         # solver Gurobi (comparación en B1); usa la licencia
+                         # restringida que trae el paquete, suficiente para este caso
+
+# ------------------------------------------------------------------
+# Entrega 1 (Codigo/CasodeEstudio.ipynb) — entorno SEPARADO
+# statsforecast 2.0.3 exige scipy<1.16, por lo que no puede convivir con
+# las versiones de arriba. Para reproducir la Entrega 1 usar otro entorno:
+#   pip install "statsforecast==2.0.3" "nbformat==5.10.4" "nbclient==0.10.2" pandas matplotlib Pillow
+# En Google Colab cada notebook instala sus propias dependencias en la primera celda.
+# ------------------------------------------------------------------
