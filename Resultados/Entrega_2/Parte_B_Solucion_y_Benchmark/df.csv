@@ -1,0 +1,26 @@
+﻿,Restricción,Detalle,Cumple
+0,Pedido en firme (20),CIT-L05,True
+1,"Lote mínimo y cota M (6), (18)",CIT-L05,True
+2,Pedido en firme (20),FUN-B05,True
+3,"Lote mínimo y cota M (6), (18)",FUN-B05,True
+4,Pedido en firme (20),NEC-D05,True
+5,"Lote mínimo y cota M (6), (18)",NEC-D05,True
+6,Pedido en firme (20),CIT-L15,True
+7,"Lote mínimo y cota M (6), (18)",CIT-L15,True
+8,Pedido en firme (20),CIT-L30,True
+9,"Lote mínimo y cota M (6), (18)",CIT-L30,True
+10,Pedido en firme (20),FUN-B30,True
+11,"Lote mínimo y cota M (6), (18)",FUN-B30,True
+12,Pedido en firme (20),FUN-B15,True
+13,"Lote mínimo y cota M (6), (18)",FUN-B15,True
+14,Pedido en firme (20),NEC-D15,True
+15,"Lote mínimo y cota M (6), (18)",NEC-D15,True
+16,Pedido en firme (20),NEC-D30,True
+17,"Lote mínimo y cota M (6), (18)",NEC-D30,True
+18,Preparación de la ruta = preparación del modelo (10),L1,True
+19,Capacidad de envasado (11),L1: 40.00 h ≤ 40.00 h,True
+20,Tope de horas extra (16),L1,True
+21,Preparación de la ruta = preparación del modelo (10),L2,True
+22,Capacidad de envasado (11),L2: 48.00 h ≤ 48.00 h,True
+23,Tope de horas extra (16),L2,True
+24,Jarabe mezclado en la semana 11 (13),56.95 h ≤ 56.95 h,True

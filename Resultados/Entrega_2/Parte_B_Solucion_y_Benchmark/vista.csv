@@ -1,0 +1,4 @@
+﻿,Solver,Costo (CLP),Cota inferior (CLP),Brecha (%),Tiempo (s),Estado,Óptimo exacto acreditado,Verificado
+0,CBC / PuLP,1.009.822.947,1.004.923.217,"0,4852","37,62",Dentro de tolerancia,No,True
+1,HiGHS / PuLP,1.012.510.824,1.007.448.332,"0,5000","61,34",Dentro de tolerancia,No,True
+2,Gurobi / PuLP,1.011.295.759,1.006.340.424,"0,4900","1,67",Dentro de tolerancia,No,True

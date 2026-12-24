@@ -1,0 +1,61 @@
+{
+  "corrida": "CBC · Base · semilla 42",
+  "generado_utc": "2026-12-24T21:46:53+00:00",
+  "solver": "CBC",
+  "estado": "Dentro de tolerancia",
+  "objetivo_clp": 1009822947.34,
+  "cota_inferior_clp": 1004923216.776,
+  "brecha": 0.004852068945537736,
+  "tiempo_s": 37.6,
+  "semilla": 42,
+  "limite_s": 900,
+  "brecha_meta": 0.005,
+  "hilos": 1,
+  "revision_datos": "abcc58420776bcce18b5bd094cda3b04e877854f",
+  "configuracion": {
+    "python": "3.13.18",
+    "pulp": "2.9.0",
+    "cbc": "2.10.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "revision": "abcc58420776bcce18b5bd094cda3b04e877854f",
+    "semilla": 42,
+    "limite_s": 900,
+    "gap": 0.005,
+    "hilos": 1,
+    "semana_0_regular": 55.0,
+    "afectar_semana_0": true,
+    "tarifa_L1": "tarifa L2",
+    "horas_cambio_formato": {
+      "L1": 0.4,
+      "L2": 0.6
+    },
+    "costo_cambio_formato": 38000.0,
+    "costo_hora_CIP": 74000.0,
+    "sha256_traspaso_E1": {
+      "merma_por_linea.csv": "3932f17ed55a8edd2ee70616fcdb684640ad103550e4463f794b93db31fc4a22",
+      "sobrellenado_por_formato.csv": "f3fdc459f7f819eb682fb258f5a2cc7b84be219082bf08f25751f99caeabb0af",
+      "traspaso_entrega2.csv": "6878b0c5eb0fe5751d83630ba65260f6a22333b0c0fbb4c0718f8d1da0530cd6",
+      "sigma_error_acumulado_lead_time.csv": "bf93b9d1b255402a8c65f56bb00ee898f41a172aff3642734ffddd1ce483c5d9"
+    },
+    "solver_elegido": "CBC"
+  },
+  "verificador": {
+    "verificado": true,
+    "violaciones": 0
+  },
+  "semana_12": {
+    "cajas_brutas": 15625.6,
+    "cajas_vendibles": 15219.6,
+    "compromiso": 6819.0,
+    "preparacion_h": 6.6,
+    "coincide_tabla_C1": true
+  },
+  "sha256": {
+    "programa_semana_12.csv": "585f39de0db85564f93adc09611987ef762bc25c870342240aab1507e84d6c56",
+    "preparaciones_semana_12.csv": "ec0a846e280752a6e0226f6de01db40c0f8a97dac838777fa60b4af83145b119",
+    "verificacion_semana_12.csv": "bcf65493333286e5a47653240387a84eb5380dac923aec7c43251f9a9b161722"
+  }
+}
