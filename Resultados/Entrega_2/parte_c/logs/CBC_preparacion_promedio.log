@@ -2,7 +2,7 @@ Welcome to the CBC MILP Solver
 Version: 2.10.3 
 Build Date: Dec 15 2019 
 
-command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/9e9471debfc94f259bd2ace95e963e3b-pulp.mps -sec 900 -randomSeed 42 -randomCbcSeed 42 -ratio 0.005 -threads 1 -timeMode elapsed -branch -printingOptions all -solution /tmp/9e9471debfc94f259bd2ace95e963e3b-pulp.sol (default strategy 1)
+command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/0679da709a414fe191eb4f67ababa64f-pulp.mps -sec 900 -randomSeed 42 -randomCbcSeed 42 -ratio 0.005 -threads 1 -timeMode elapsed -branch -printingOptions all -solution /tmp/0679da709a414fe191eb4f67ababa64f-pulp.sol (default strategy 1)
 At line 2 NAME          MODEL
 At line 3 ROWS
 At line 1179 COLUMNS
@@ -17,7 +17,7 @@ randomCbcSeed was changed from -1 to 42
 ratioGap was changed from 0 to 0.005
 threads was changed from 0 to 1
 Option for timeMode changed from cpu to elapsed
-Continuous objective value is 1.00012e+09 - 0.03 seconds
+Continuous objective value is 1.00012e+09 - 0.02 seconds
 Cgl0003I 0 fixed, 0 tightened bounds, 30 strengthened rows, 9 substitutions
 Cgl0003I 0 fixed, 0 tightened bounds, 8 strengthened rows, 0 substitutions
 Cgl0003I 0 fixed, 0 tightened bounds, 3 strengthened rows, 0 substitutions
@@ -37,7 +37,7 @@ Cbc0038I Relaxing continuous gives 1.23886e+09
 Cbc0038I Before mini branch and bound, 18 integers at bound fixed and 102 continuous
 Cbc0038I Full problem 966 rows 791 columns, reduced to 806 rows 624 columns - 25 fixed gives 652, 544 - still too large
 Cbc0038I Full problem 966 rows 791 columns, reduced to 603 rows 517 columns - too large
-Cbc0038I Mini branch and bound did not improve solution (0.24 seconds)
+Cbc0038I Mini branch and bound did not improve solution (0.18 seconds)
 Cbc0038I Freeing continuous variables gives a solution of 1.23886e+09
 Cbc0038I Round again with cutoff of 1.2152e+09
 Cbc0038I Pass   9: suminf.   25.93285 (146) obj. 1.18266e+09 iterations 0
@@ -52,7 +52,7 @@ Cbc0038I Relaxing continuous gives 1.20021e+09
 Cbc0038I Before mini branch and bound, 19 integers at bound fixed and 108 continuous
 Cbc0038I Full problem 966 rows 791 columns, reduced to 798 rows 616 columns - 75 fixed gives 532, 481 - still too large
 Cbc0038I Full problem 966 rows 791 columns, reduced to 509 rows 465 columns - too large
-Cbc0038I Mini branch and bound did not improve solution (0.41 seconds)
+Cbc0038I Mini branch and bound did not improve solution (0.30 seconds)
 Cbc0038I Round again with cutoff of 1.16061e+09
 Cbc0038I Pass  16: suminf.   27.25425 (157) obj. 1.16061e+09 iterations 38
 Cbc0038I Pass  17: suminf.   21.04767 (139) obj. 1.16061e+09 iterations 112
@@ -69,7 +69,7 @@ Cbc0038I Relaxing continuous gives 1.15828e+09
 Cbc0038I Before mini branch and bound, 15 integers at bound fixed and 118 continuous
 Cbc0038I Full problem 966 rows 791 columns, reduced to 800 rows 603 columns - 57 fixed gives 576, 485 - still too large
 Cbc0038I Full problem 966 rows 791 columns, reduced to 557 rows 470 columns - too large
-Cbc0038I Mini branch and bound did not improve solution (0.60 seconds)
+Cbc0038I Mini branch and bound did not improve solution (0.44 seconds)
 Cbc0038I Freeing continuous variables gives a solution of 1.15828e+09
 Cbc0038I Round again with cutoff of 1.11147e+09
 Cbc0038I Pass  26: suminf.   28.24416 (182) obj. 1.11147e+09 iterations 100
@@ -85,7 +85,7 @@ Cbc0038I Relaxing continuous gives 1.10952e+09
 Cbc0038I Before mini branch and bound, 15 integers at bound fixed and 123 continuous
 Cbc0038I Full problem 966 rows 791 columns, reduced to 780 rows 591 columns - 51 fixed gives 626, 514 - still too large
 Cbc0038I Full problem 966 rows 791 columns, reduced to 606 rows 501 columns - too large
-Cbc0038I Mini branch and bound did not improve solution (0.79 seconds)
+Cbc0038I Mini branch and bound did not improve solution (0.58 seconds)
 Cbc0038I Round again with cutoff of 1.07734e+09
 Cbc0038I Pass  34: suminf.   28.94795 (205) obj. 1.07734e+09 iterations 72
 Cbc0038I Pass  35: suminf.   21.99189 (175) obj. 1.07734e+09 iterations 179
@@ -102,7 +102,7 @@ Cbc0038I Relaxing continuous gives 1.07236e+09
 Cbc0038I Before mini branch and bound, 16 integers at bound fixed and 157 continuous
 Cbc0038I Full problem 966 rows 791 columns, reduced to 731 rows 543 columns - 51 fixed gives 565, 463 - still too large
 Cbc0038I Full problem 966 rows 791 columns, reduced to 538 rows 446 columns - too large
-Cbc0038I Mini branch and bound did not improve solution (1.02 seconds)
+Cbc0038I Mini branch and bound did not improve solution (0.71 seconds)
 Cbc0038I Round again with cutoff of 1.04432e+09
 Cbc0038I Pass  44: suminf.   30.01235 (228) obj. 1.04432e+09 iterations 77
 Cbc0038I Pass  45: suminf.   23.47398 (207) obj. 1.04432e+09 iterations 171
@@ -120,47 +120,47 @@ Cbc0038I Relaxing continuous gives 1.04167e+09
 Cbc0038I Before mini branch and bound, 13 integers at bound fixed and 163 continuous
 Cbc0038I Full problem 966 rows 791 columns, reduced to 711 rows 525 columns - 44 fixed gives 609, 478 - still too large
 Cbc0038I Full problem 966 rows 791 columns, reduced to 589 rows 465 columns - too large
-Cbc0038I Mini branch and bound did not improve solution (1.24 seconds)
-Cbc0038I After 1.29 seconds - Feasibility pump exiting with objective of 1.04167e+09 - took 1.15 seconds
-Cbc0012I Integer solution of 1.0416675e+09 found by feasibility pump after 0 iterations and 0 nodes (1.30 seconds)
+Cbc0038I Mini branch and bound did not improve solution (0.87 seconds)
+Cbc0038I After 0.91 seconds - Feasibility pump exiting with objective of 1.04167e+09 - took 0.84 seconds
+Cbc0012I Integer solution of 1.0416675e+09 found by feasibility pump after 0 iterations and 0 nodes (0.91 seconds)
 Cbc0031I 229 added rows had average density of 5.9694323
 Cbc0013I At root node, 229 cuts changed objective from 1.0022529e+09 to 1.0075023e+09 in 18 passes
-Cbc0014I Cut generator 0 (Probing) - 159 row cuts average 2.1 elements, 0 column cuts (150 active)  in 0.087 seconds - new frequency is 1
-Cbc0014I Cut generator 1 (Gomory) - 214 row cuts average 15.3 elements, 0 column cuts (0 active)  in 0.100 seconds - new frequency is 1
-Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.016 seconds - new frequency is -100
+Cbc0014I Cut generator 0 (Probing) - 159 row cuts average 2.1 elements, 0 column cuts (150 active)  in 0.070 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 214 row cuts average 15.3 elements, 0 column cuts (0 active)  in 0.086 seconds - new frequency is 1
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.014 seconds - new frequency is -100
 Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.003 seconds - new frequency is -100
-Cbc0014I Cut generator 4 (MixedIntegerRounding2) - 472 row cuts average 5.9 elements, 0 column cuts (0 active)  in 0.018 seconds - new frequency is 1
-Cbc0014I Cut generator 5 (FlowCover) - 138 row cuts average 3.0 elements, 0 column cuts (0 active)  in 0.017 seconds - new frequency is 1
-Cbc0014I Cut generator 6 (TwoMirCuts) - 390 row cuts average 81.6 elements, 0 column cuts (0 active)  in 0.177 seconds - new frequency is 1
-Cbc0010I After 0 nodes, 1 on tree, 1.0416675e+09 best solution, best possible 1.0075023e+09 (3.30 seconds)
-Cbc0012I Integer solution of 1.0140366e+09 found by heuristic after 4766 iterations and 83 nodes (6.56 seconds)
-Cbc0012I Integer solution of 1.013938e+09 found by heuristic after 5623 iterations and 145 nodes (6.73 seconds)
-Cbc0012I Integer solution of 1.0125949e+09 found by heuristic after 20281 iterations and 656 nodes (10.72 seconds)
-Cbc0010I After 1000 nodes, 443 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (16.18 seconds)
-Cbc0010I After 2000 nodes, 934 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (27.75 seconds)
-Cbc0010I After 3000 nodes, 1406 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (37.56 seconds)
-Cbc0010I After 4000 nodes, 1873 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (48.20 seconds)
-Cbc0010I After 5000 nodes, 2322 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (57.72 seconds)
-Cbc0010I After 6000 nodes, 2780 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (66.46 seconds)
-Cbc0010I After 7000 nodes, 3232 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (76.24 seconds)
-Cbc0010I After 8000 nodes, 3675 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (86.55 seconds)
-Cbc0010I After 9000 nodes, 4119 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (95.80 seconds)
-Cbc0012I Integer solution of 1.012496e+09 found by heuristic after 363609 iterations and 9217 nodes (98.28 seconds)
-Cbc0030I Thread 0 used 9219 times,  waiting to start 0.62115526, 92.023189 cpu time, 58135 locks, 1.677912 locked, 0.011115789 waiting for locks
-Cbc0030I Main thread 94.525151 waiting for threads,  18464 locks, 0.019395113 locked, 0.0045444965 waiting for locks
+Cbc0014I Cut generator 4 (MixedIntegerRounding2) - 472 row cuts average 5.9 elements, 0 column cuts (0 active)  in 0.015 seconds - new frequency is 1
+Cbc0014I Cut generator 5 (FlowCover) - 138 row cuts average 3.0 elements, 0 column cuts (0 active)  in 0.014 seconds - new frequency is 1
+Cbc0014I Cut generator 6 (TwoMirCuts) - 390 row cuts average 81.6 elements, 0 column cuts (0 active)  in 0.102 seconds - new frequency is 1
+Cbc0010I After 0 nodes, 1 on tree, 1.0416675e+09 best solution, best possible 1.0075023e+09 (2.60 seconds)
+Cbc0012I Integer solution of 1.0140366e+09 found by heuristic after 4766 iterations and 83 nodes (5.95 seconds)
+Cbc0012I Integer solution of 1.013938e+09 found by heuristic after 5623 iterations and 145 nodes (6.18 seconds)
+Cbc0012I Integer solution of 1.0125949e+09 found by heuristic after 20281 iterations and 656 nodes (10.94 seconds)
+Cbc0010I After 1000 nodes, 443 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (15.19 seconds)
+Cbc0010I After 2000 nodes, 934 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (27.23 seconds)
+Cbc0010I After 3000 nodes, 1406 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (37.33 seconds)
+Cbc0010I After 4000 nodes, 1873 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (46.59 seconds)
+Cbc0010I After 5000 nodes, 2322 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (56.20 seconds)
+Cbc0010I After 6000 nodes, 2780 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (65.75 seconds)
+Cbc0010I After 7000 nodes, 3232 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (74.04 seconds)
+Cbc0010I After 8000 nodes, 3675 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (84.08 seconds)
+Cbc0010I After 9000 nodes, 4119 on tree, 1.0125949e+09 best solution, best possible 1.0075023e+09 (94.57 seconds)
+Cbc0012I Integer solution of 1.012496e+09 found by heuristic after 363609 iterations and 9217 nodes (96.61 seconds)
+Cbc0030I Thread 0 used 9219 times,  waiting to start 0.65367508, 90.8365 cpu time, 58135 locks, 1.6656775 locked, 0.010000467 waiting for locks
+Cbc0030I Main thread 93.549478 waiting for threads,  18464 locks, 0.017594337 locked, 0.0041127205 waiting for locks
 Cbc0011I Exiting as integer gap of 4993747.5 less than 1e-10 or 0.5%
-Cbc0001I Search completed - best objective 1012496030.912146, took 363620 iterations and 9219 nodes (98.39 seconds)
+Cbc0001I Search completed - best objective 1012496030.912146, took 363620 iterations and 9219 nodes (96.73 seconds)
 Cbc0032I Strong branching done 4900 times (99765 iterations), fathomed 1 nodes and fixed 545 variables
 Cbc0035I Maximum depth 70, 897 variables fixed on reduced cost
 Cuts at root node changed objective from 1.00225e+09 to 1.0075e+09
-Probing was tried 4192 times and created 2587 cuts of which 300 were active after adding rounds of cuts (3.267 seconds)
-Gomory was tried 4192 times and created 10530 cuts of which 0 were active after adding rounds of cuts (4.232 seconds)
-Knapsack was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.031 seconds)
-Clique was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.006 seconds)
-MixedIntegerRounding2 was tried 4192 times and created 13098 cuts of which 0 were active after adding rounds of cuts (2.986 seconds)
-FlowCover was tried 4192 times and created 3718 cuts of which 0 were active after adding rounds of cuts (3.554 seconds)
-TwoMirCuts was tried 4192 times and created 782 cuts of which 0 were active after adding rounds of cuts (2.075 seconds)
-ZeroHalf was tried 2 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.019 seconds)
+Probing was tried 4192 times and created 2587 cuts of which 300 were active after adding rounds of cuts (3.217 seconds)
+Gomory was tried 4192 times and created 10530 cuts of which 0 were active after adding rounds of cuts (4.118 seconds)
+Knapsack was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.027 seconds)
+Clique was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.005 seconds)
+MixedIntegerRounding2 was tried 4192 times and created 13098 cuts of which 0 were active after adding rounds of cuts (2.938 seconds)
+FlowCover was tried 4192 times and created 3718 cuts of which 0 were active after adding rounds of cuts (3.494 seconds)
+TwoMirCuts was tried 4192 times and created 782 cuts of which 0 were active after adding rounds of cuts (1.897 seconds)
+ZeroHalf was tried 2 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.012 seconds)
 ImplicationCuts was tried 41 times and created 4 cuts of which 0 were active after adding rounds of cuts (0.001 seconds)
 
 Result - Optimal solution found (within gap tolerance)
@@ -170,9 +170,9 @@ Lower bound:                    1007502283.430
 Gap:                            0.00
 Enumerated nodes:               9219
 Total iterations:               363620
-Time (CPU seconds):             95.91
-Time (Wallclock seconds):       98.45
+Time (CPU seconds):             94.10
+Time (Wallclock seconds):       96.78
 
 Option for printingOptions changed from normal to all
-Total time (CPU seconds):       95.92   (Wallclock seconds):       98.47
+Total time (CPU seconds):       94.11   (Wallclock seconds):       96.78
 

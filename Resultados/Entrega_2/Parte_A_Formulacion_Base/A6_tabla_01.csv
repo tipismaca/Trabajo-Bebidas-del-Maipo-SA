@@ -1,0 +1,10 @@
+﻿SKU,Línea,Lote mínimo L_i (cajas),Menor lote del plan (cajas),Holgura (veces el mínimo)
+CIT-L30,L2,70.0,70.0,1.0
+FUN-B05,L1,550.0,936.0,1.7
+NEC-D15,L2,600.0,1106.0,1.84
+FUN-B30,L2,30.0,68.0,2.27
+NEC-D30,L2,140.0,323.0,2.31
+CIT-L15,L2,430.0,1059.0,2.46
+FUN-B15,L2,360.0,1416.0,3.93
+NEC-D05,L1,350.0,1628.0,4.65
+CIT-L05,L1,350.0,1807.0,5.16

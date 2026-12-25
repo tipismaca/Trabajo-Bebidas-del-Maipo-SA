@@ -1,0 +1,12 @@
+﻿,Con regla (CLP),Sin regla (CLP),Diferencia (CLP)
+Producción variable,970598062.0,673244473.0,297353589.0
+Sobrellenado (litros extra),5640933.0,4157339.0,1483594.0
+Inventario,23239994.0,8880530.0,14359465.0
+Atraso (backlog),0.0,90453592.0,-90453592.0
+Uso de reserva (bajo SS),0.0,43548808.0,-43548808.0
+CIP envasado,2249600.0,3596400.0,-1346800.0
+CIP mezcla,2220000.0,2841600.0,-621600.0
+Cambios de formato,608000.0,760000.0,-152000.0
+Horas extra envasado,2831112.0,0.0,2831112.0
+Horas extra mezcla,2435246.0,0.0,2435246.0
+TOTAL,1009822947.0,827482742.0,182340205.0

@@ -1,26 +1,18 @@
-﻿,Restricción,Detalle,Cumple
-0,Pedido en firme (20),CIT-L05,True
-1,"Lote mínimo y cota M (6), (18)",CIT-L05,True
-2,Pedido en firme (20),FUN-B05,True
-3,"Lote mínimo y cota M (6), (18)",FUN-B05,True
-4,Pedido en firme (20),NEC-D05,True
-5,"Lote mínimo y cota M (6), (18)",NEC-D05,True
-6,Pedido en firme (20),CIT-L15,True
-7,"Lote mínimo y cota M (6), (18)",CIT-L15,True
-8,Pedido en firme (20),CIT-L30,True
-9,"Lote mínimo y cota M (6), (18)",CIT-L30,True
-10,Pedido en firme (20),FUN-B30,True
-11,"Lote mínimo y cota M (6), (18)",FUN-B30,True
-12,Pedido en firme (20),FUN-B15,True
-13,"Lote mínimo y cota M (6), (18)",FUN-B15,True
-14,Pedido en firme (20),NEC-D15,True
-15,"Lote mínimo y cota M (6), (18)",NEC-D15,True
-16,Pedido en firme (20),NEC-D30,True
-17,"Lote mínimo y cota M (6), (18)",NEC-D30,True
-18,Preparación de la ruta = preparación del modelo (10),L1,True
-19,Capacidad de envasado (11),L1: 40.00 h ≤ 40.00 h,True
-20,Tope de horas extra (16),L1,True
-21,Preparación de la ruta = preparación del modelo (10),L2,True
-22,Capacidad de envasado (11),L2: 48.00 h ≤ 48.00 h,True
-23,Tope de horas extra (16),L2,True
-24,Jarabe mezclado en la semana 11 (13),56.95 h ≤ 56.95 h,True
+﻿,Componente,CBC · Entrega 2 (CLP),Gurobi · definitiva (CLP),Diferencia
+0,Producción variable,970598061.8210403,970598061.2624785,-0.5585618019104004
+1,Sobrellenado (litros extra),5640933.427636735,5640933.433151941,0.0055152056738734245
+2,Inventario,23239994.39144999,22902452.9301331,-337541.461316891
+3,Atraso (backlog),0.0,0.0,0.0
+4,Uso de reserva (bajo SS),0.0,0.0,0.0
+5,CIP envasado,2249600.0,1938800.0,-310800.0
+6,CIP mezcla,2220000.0,2131200.0,-88800.0
+7,Cambios de formato,608000.0,646000.0,38000.0
+8,Horas extra envasado,2831111.6568,2931911.65591761,100799.99911761004
+9,Horas extra mezcla,2435246.0423500002,2176777.251650911,-258468.7906990894
+10,Costo total,1009822947.3392763,1008966136.5333321,-856810.8059442043
+11,Cota inferior,1004923216.776,1008491140.1157845,3567923.339784503
+12,Brecha (%),0.4852068945537736,0.04707753812031844,-0.43812935643345513
+13,Tiempo (s),38.45432652100044,1044.359848917,1005.9055223959995
+14,Horas extra (h),36.97785545,35.44174973649074,-1.536105713509258
+15,Inventario medio (cajas),18817.809223846154,18544.496299702932,-273.3129241432216
+16,Atraso + reserva (cajas-sem.),0.0,0.0,0.0

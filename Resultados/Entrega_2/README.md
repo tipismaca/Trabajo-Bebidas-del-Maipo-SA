@@ -1,5 +1,5 @@
 # Resultados — Entrega 2 (Planificación Táctica MILP)
-Actualizado automáticamente desde Colab el `2026-12-24 22:38`.
+Actualizado automáticamente desde Colab el `2026-12-25 00:52`.
 ## Estructura de carpetas
 - `Parte_A_Formulacion_Base/`: Tablas de balance, merma, cotas $M_{it}$, capacidad de líneas/mezcla, stock de seguridad y condiciones de borde.
 - `Parte_B_Solucion_y_Benchmark/`: Comparación de solvers (CBC, HiGHS, Gurobi), plan óptimo y contraste contra Lote por Lote (L4L).
@@ -9,7 +9,7 @@ Actualizado automáticamente desde Colab el `2026-12-24 22:38`.
 
 ## Corrida definitiva
 
-CBC · Base · semilla 42 · CLP 1,009,822,947 · brecha 0.485 % · revisión de datos `abcc584`
+Gurobi · refinado desde CBC · semilla 42 · CLP 1,008,966,137 · brecha 0.047 % · revisión de datos `abcc584`
 
 ## Figuras generadas
 - `A3_horas_por_semana.png`

@@ -2,7 +2,7 @@ Welcome to the CBC MILP Solver
 Version: 2.10.3 
 Build Date: Dec 15 2019 
 
-command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/534bd327337d429796f8ee1d394a4b6c-pulp.mps -mips /tmp/534bd327337d429796f8ee1d394a4b6c-pulp.mst -sec 900 -randomSeed 42 -randomCbcSeed 42 -ratio 0.005 -threads 1 -timeMode elapsed -branch -printingOptions all -solution /tmp/534bd327337d429796f8ee1d394a4b6c-pulp.sol (default strategy 1)
+command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/af23d4da900949edad208091b21f1b45-pulp.mps -mips /tmp/af23d4da900949edad208091b21f1b45-pulp.mst -sec 900 -randomSeed 42 -randomCbcSeed 42 -ratio 0.005 -threads 1 -timeMode elapsed -branch -printingOptions all -solution /tmp/af23d4da900949edad208091b21f1b45-pulp.sol (default strategy 1)
 At line 2 NAME          MODEL
 At line 3 ROWS
 At line 1491 COLUMNS
@@ -11,7 +11,7 @@ At line 15227 BOUNDS
 At line 16489 ENDATA
 Problem MODEL has 1486 rows, 1962 columns and 8989 elements
 Coin0008I MODEL read with 0 errors
-opening mipstart file /tmp/534bd327337d429796f8ee1d394a4b6c-pulp.mst.
+opening mipstart file /tmp/af23d4da900949edad208091b21f1b45-pulp.mst.
 MIPStart values read for 1962 variables.
 seconds was changed from 1e+100 to 900
 randomSeed was changed from 1234567 to 42
@@ -33,31 +33,31 @@ Cgl0003I 0 fixed, 0 tightened bounds, 113 strengthened rows, 0 substitutions
 Cgl0004I processed model has 1074 rows, 1607 columns (1124 integer (1124 of which binary)) and 7949 elements
 Cbc0045I Trying just fixing integer variables (and fixingish SOS).
 Cbc0045I MIPStart provided solution with cost 1.00982e+09
-Cbc0012I Integer solution of 1.0098229e+09 found by Reduced search after 0 iterations and 0 nodes (0.36 seconds)
+Cbc0012I Integer solution of 1.0098229e+09 found by Reduced search after 0 iterations and 0 nodes (0.35 seconds)
 Cbc0038I Full problem 1074 rows 1607 columns, reduced to 877 rows 754 columns - too large
 Cbc0031I 181 added rows had average density of 11.712707
 Cbc0013I At root node, 181 cuts changed objective from 1.0018454e+09 to 1.0052276e+09 in 18 passes
-Cbc0014I Cut generator 0 (Probing) - 127 row cuts average 2.0 elements, 0 column cuts (143 active)  in 0.288 seconds - new frequency is 1
-Cbc0014I Cut generator 1 (Gomory) - 169 row cuts average 24.7 elements, 0 column cuts (0 active)  in 0.265 seconds - new frequency is 1
-Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.029 seconds - new frequency is -100
+Cbc0014I Cut generator 0 (Probing) - 127 row cuts average 2.0 elements, 0 column cuts (143 active)  in 0.281 seconds - new frequency is 1
+Cbc0014I Cut generator 1 (Gomory) - 169 row cuts average 24.7 elements, 0 column cuts (0 active)  in 0.266 seconds - new frequency is 1
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.030 seconds - new frequency is -100
 Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.006 seconds - new frequency is -100
 Cbc0014I Cut generator 4 (MixedIntegerRounding2) - 227 row cuts average 4.2 elements, 0 column cuts (0 active)  in 0.022 seconds - new frequency is 1
-Cbc0014I Cut generator 5 (FlowCover) - 100 row cuts average 3.0 elements, 0 column cuts (0 active)  in 0.017 seconds - new frequency is 1
+Cbc0014I Cut generator 5 (FlowCover) - 100 row cuts average 3.0 elements, 0 column cuts (0 active)  in 0.016 seconds - new frequency is 1
 Cbc0014I Cut generator 6 (TwoMirCuts) - 414 row cuts average 62.6 elements, 0 column cuts (0 active)  in 0.075 seconds - new frequency is -100
-Cbc0030I Thread 0 used 0 times,  waiting to start 0.0029330254, 0 cpu time, 0 locks, 0 locked, 0 waiting for locks
-Cbc0030I Main thread 0 waiting for threads,  1 locks, 6.9141388e-06 locked, 9.5367432e-07 waiting for locks
+Cbc0030I Thread 0 used 0 times,  waiting to start 0.0028791428, 0 cpu time, 0 locks, 0 locked, 0 waiting for locks
+Cbc0030I Main thread 0 waiting for threads,  1 locks, 5.0067902e-06 locked, 9.5367432e-07 waiting for locks
 Cbc0011I Exiting as integer gap of 4595349.9 less than 1e-10 or 0.5%
-Cbc0001I Search completed - best objective 1009822946.924802, took 1549 iterations and 0 nodes (1.85 seconds)
+Cbc0001I Search completed - best objective 1009822946.924802, took 1549 iterations and 0 nodes (1.82 seconds)
 Cbc0035I Maximum depth 0, 0 variables fixed on reduced cost
 Cuts at root node changed objective from 1.00185e+09 to 1.00523e+09
-Probing was tried 36 times and created 254 cuts of which 286 were active after adding rounds of cuts (0.577 seconds)
-Gomory was tried 36 times and created 338 cuts of which 0 were active after adding rounds of cuts (0.530 seconds)
-Knapsack was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.058 seconds)
+Probing was tried 36 times and created 254 cuts of which 286 were active after adding rounds of cuts (0.561 seconds)
+Gomory was tried 36 times and created 338 cuts of which 0 were active after adding rounds of cuts (0.532 seconds)
+Knapsack was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.060 seconds)
 Clique was tried 36 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.011 seconds)
-MixedIntegerRounding2 was tried 36 times and created 454 cuts of which 0 were active after adding rounds of cuts (0.043 seconds)
+MixedIntegerRounding2 was tried 36 times and created 454 cuts of which 0 were active after adding rounds of cuts (0.044 seconds)
 FlowCover was tried 36 times and created 200 cuts of which 0 were active after adding rounds of cuts (0.033 seconds)
 TwoMirCuts was tried 36 times and created 828 cuts of which 0 were active after adding rounds of cuts (0.149 seconds)
-ZeroHalf was tried 2 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.022 seconds)
+ZeroHalf was tried 2 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.021 seconds)
 
 Result - Optimal solution found (within gap tolerance)
 
@@ -66,9 +66,9 @@ Lower bound:                    1005227597.014
 Gap:                            0.00
 Enumerated nodes:               0
 Total iterations:               1549
-Time (CPU seconds):             1.83
-Time (Wallclock seconds):       1.91
+Time (CPU seconds):             1.80
+Time (Wallclock seconds):       1.87
 
 Option for printingOptions changed from normal to all
-Total time (CPU seconds):       1.85   (Wallclock seconds):       1.92
+Total time (CPU seconds):       1.81   (Wallclock seconds):       1.89
 
