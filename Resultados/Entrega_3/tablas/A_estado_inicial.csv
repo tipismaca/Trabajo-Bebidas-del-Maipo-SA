@@ -1,0 +1,5 @@
+caso,linea,estado_inicial,atrasadas,horas_prep,horas_extra,costo_total_clp
+Cierre real de la semana 11 (caso base),L1,FUN-B05,0,4.200000000000001,1.7999999999999938,613199.999999999
+Cierre real de la semana 11 (caso base),L2,NEC-D30,0,7.399999999999999,3.1999999999999895,1072399.9999999981
+Líneas limpias (supuesto E2),L1,limpia,0,4.200000000000001,1.7999999999999938,613199.999999999
+Líneas limpias (supuesto E2),L2,limpia,0,6.000000000000002,1.79999999999999,727199.9999999984

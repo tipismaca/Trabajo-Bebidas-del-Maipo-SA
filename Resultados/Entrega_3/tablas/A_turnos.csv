@@ -1,0 +1,7 @@
+calendario,descripcion,atrasadas,suma_wT,horas_extra,horas_prep,horas_noche,costo_total_clp,termina,factible
+LMX_AB,"Turnos A y B lun-mié (dos cuadrillas), extra a continuación",0,0.0,4.999999999999983,11.6,0.0,1685599.9999999972,Jue 09:12,True
+A_extendido,"Turno A extendido, lun-vie 06:00",0,0.0,6.599999999999984,13.200000000000001,0.0,2066399.9999999972,Vie 16:12,True
+Diurno_08,"Turno diurno, lun-vie 08:00",0,0.0,6.599999999999984,13.200000000000001,0.0,2066399.9999999972,Vie 17:36,True
+A_con_sabado,"Turno A de 8 h, L2 incluye sábado",0,0.0,7.199999999999983,13.800000000000002,0.0,2205199.999999997,Sáb 14:00,True
+Tarde_14,"Turno B, lun-vie 14:00",0,0.0,9.282500415127874,15.000000000000004,21.682500415127862,2650260.069741483,Vie 00:21,True
+Noche_22,"Turno C, lun-vie 22:00",0,0.0,6.599999999999984,13.200000000000001,140.0,2066399.9999999972,Vie 07:36,True

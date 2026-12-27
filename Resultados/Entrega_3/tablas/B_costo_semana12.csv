@@ -1,0 +1,4 @@
+escenario,horas_preparacion,horas_extra,costo_preparacion_clp,costo_horas_extra_clp,multas_clp,total_semana12_clp
+Plan E2 presupuestado,6.6,0.0,469200.0,0.0,0.0,469200.0
+Plan E2 ejecutado en planta,11.6,4.999999999999983,845600.0,839999.9999999972,0.0,1685599.9999999972
+Plan corregido ejecutado,12.200000000000001,12.002605060383203,883600.0,2016437.6501443782,0.0,2900037.650144378
