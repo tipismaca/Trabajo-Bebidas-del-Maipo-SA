@@ -1,6 +1,6 @@
 # ------------------------------------------------------------------
 # Requerimientos — Trabajo Bebidas del Maipo S.A.
-# Entrega 2: Planificación táctica de producción (MIP) — Codigo/CasodeEstudioE2.ipynb
+# Entregas 2 y 3: plan táctico (MIP), secuenciamiento y cierre del ciclo
 #
 # Versiones fijadas según Resultados/Entrega_2/registro/configuracion.json,
 # es decir, las de la corrida que generó los resultados publicados.
@@ -17,7 +17,6 @@ numpy==2.4.6
 pandas==2.2.3
 scipy==1.16.3            # norm.ppf para el stock de seguridad (A4)
 matplotlib==3.10.0
-ipython                  # display() de tablas en el notebook
 
 # --- Modelamiento y resolución del MIP ---
 pulp==2.9.0              # incluye el solver CBC 2.10.3 (solver del plan base)
@@ -25,10 +24,11 @@ highspy==1.16.0          # solver HiGHS (comparación de solvers en B1)
 gurobipy==14.0.0         # solver Gurobi (comparación en B1); usa la licencia
                          # restringida que trae el paquete, suficiente para este caso
 
-# ------------------------------------------------------------------
-# Entrega 1 (Codigo/CasodeEstudio.ipynb) — entorno SEPARADO
-# statsforecast 2.0.3 exige scipy<1.16, por lo que no puede convivir con
-# las versiones de arriba. Para reproducir la Entrega 1 usar otro entorno:
-#   pip install "statsforecast==2.0.3" "nbformat==5.10.4" "nbclient==0.10.2" pandas matplotlib Pillow
-# En Google Colab cada notebook instala sus propias dependencias en la primera celda.
-# ------------------------------------------------------------------
+# --- Ejecución encadenada (python main.py) ---
+ipython==9.19.1
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+
+# La Entrega 1 usa un entorno aparte (statsforecast exige scipy<1.16): requirements-e1.txt
+# main.py crea ambos entornos por su cuenta.
