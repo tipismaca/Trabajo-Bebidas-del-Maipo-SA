@@ -2,12 +2,37 @@
 
 **Autoras:** Maytte Almuna, Macarena Campos, Darlyn Jerez y Valentina Roa
 
-Repositorio del caso de estudio **Bebidas del Maipo S.A.**, organizado por entregas. La **Entrega 1** cubrió el control estadístico de calidad del llenado y el pronóstico de demanda; la **Entrega 2** (entrega actual) usa esos resultados para construir y resolver un **modelo de planificación táctica de producción (MIP)** para un horizonte de 13 semanas, y para congelar el programa de la semana focal.
+Repositorio del caso de estudio **Bebidas del Maipo S.A.**, organizado por entregas. La **Entrega 1** cubrió el control estadístico de calidad del llenado y el pronóstico de demanda; la **Entrega 2** usa esos resultados para construir y resolver un **modelo de planificación táctica de producción (MIP)** para un horizonte de 13 semanas, y para congelar el programa de la semana focal; la **Entrega 3** (final) programa la semana 12 y cierra el ciclo plan–programa.
+
+## Cómo reproducir todo (un solo comando)
+
+```bash
+python main.py
+```
+
+Encadena calidad → pronóstico → plan → programa → plan corregido → figuras → verificación, crea los entornos
+(`requirements.txt` y `requirements-e1.txt`) y deja un log por etapa en `logs/`. Tarda cerca de 30 minutos en un equipo de 2 núcleos.
+Solo la Entrega 3, desde el plan publicado: `python main.py --etapas e3 figuras verificar`.
+Se probó con Python 3.13. Parámetros editables: `config/parametros_e3.json`. Semilla 42, un hilo en los solvers.
+
+**Entrega 3** (`Codigo/CasodeEstudioE3.ipynb`):
+
+| Módulo | Contenido |
+|---|---|
+| `src/u4_secuencia.py` | Instancia, calendario, modelo exacto y reglas de despacho |
+| `src/u4_analisis.py` | Turnos, comparación de reglas y pedido urgente |
+| `src/u4_cierre.py` | Brecha, corrección del modelo de la Entrega 2 y costo de la desconexión |
+| `src/u4_verificador.py`, `src/verificar_programa.py` | Verificadores independientes del solver |
+| `src/u4_figuras.py` | Figuras de la presentación (`Resultados/Entrega_3/figuras/`) |
+| `Resultados/Entrega_3/` | Tablas, figuras, logs, planes de traspaso y `cifras.json` |
+
+---
 
 | Entrega | Tema | Notebook | Abrir en Colab |
 |---|---|---|---|
 | 1 | Calidad de llenado (cartas de control, capacidad, merma, sobrellenado) y pronóstico de demanda por SKU | `Codigo/CasodeEstudio.ipynb` | [Abrir](https://colab.research.google.com/github/tipismaca/Trabajo-Bebidas-del-Maipo-SA/blob/main/Codigo/CasodeEstudio.ipynb) |
 | **2** | **Plan táctico de producción (MIP) a 13 semanas, comparación con lote por lote, sensibilidad y programa de la semana 12** | `Codigo/CasodeEstudioE2.ipynb` | [Abrir](https://colab.research.google.com/github/tipismaca/Trabajo-Bebidas-del-Maipo-SA/blob/main/Codigo/CasodeEstudioE2.ipynb) |
+| 3 | Programación de la semana 12, reglas de despacho, pedido urgente, brecha de preparaciones y plan corregido | `Codigo/CasodeEstudioE3.ipynb` | [Abrir](https://colab.research.google.com/github/tipismaca/Trabajo-Bebidas-del-Maipo-SA/blob/main/Codigo/CasodeEstudioE3.ipynb) |
 
 ---
 
@@ -123,3 +148,4 @@ Las versiones de `requirements.txt` son las registradas en `Resultados/Entrega_2
 | Python / PuLP / CBC | 3.13.18 / 2.9.0 / 2.10.3 |
 
 Cada corrida queda registrada en `Resultados/Entrega_2/registro/registro_corridas.csv` (estado, objetivo, cota, brecha y tiempo), con su log de CBC en la misma carpeta.
+a_2/registro/registro_corridas.csv` (estado, objetivo, cota, brecha y tiempo), con su log de CBC en la misma carpeta.
