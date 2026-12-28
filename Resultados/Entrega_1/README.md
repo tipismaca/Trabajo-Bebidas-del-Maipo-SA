@@ -161,13 +161,13 @@
 ![XR_Original_L2_3.0.png](figuras/XR_Original_L2_3.0.png)
 
 ### XR_Reajuste condicionado_L1_0.5
-![XR_Reajuste condicionado_L1_0.5.png](figuras/XR_Reajuste condicionado_L1_0.5.png)
+![XR_Reajuste condicionado_L1_0.5.png](figuras/XR_Reajuste%20condicionado_L1_0.5.png)
 
 ### XR_Reajuste condicionado_L2_1.5
-![XR_Reajuste condicionado_L2_1.5.png](figuras/XR_Reajuste condicionado_L2_1.5.png)
+![XR_Reajuste condicionado_L2_1.5.png](figuras/XR_Reajuste%20condicionado_L2_1.5.png)
 
 ### XR_Reajuste condicionado_L2_3.0
-![XR_Reajuste condicionado_L2_3.0.png](figuras/XR_Reajuste condicionado_L2_3.0.png)
+![XR_Reajuste condicionado_L2_3.0.png](figuras/XR_Reajuste%20condicionado_L2_3.0.png)
 
 ### carta_p_por_linea
 ![carta_p_por_linea.png](figuras/carta_p_por_linea.png)
