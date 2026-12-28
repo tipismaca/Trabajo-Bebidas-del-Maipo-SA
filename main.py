@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Punto de entrada único: calidad → pronóstico → plan → programa → plan corregido → figuras.
+"""Punto de entrada único: calidad → pronóstico → plan → programa → plan corregido → figuras → verificación.
 
     python main.py                     # cadena completa (crea los entornos la primera vez)
-    python main.py --etapas e3 figuras verificar   # solo la Entrega 3, desde el plan publicado
-Cada etapa deja su log en logs/.
+    python main.py --etapas e3         # solo la Entrega 3, desde el plan publicado de la Entrega 2
+Cada etapa ejecuta el notebook de su entrega (Codigo/) y deja su log en logs/.
 """
 import argparse
 import json
@@ -18,7 +18,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 TRABAJO, LOGS = RAIZ / "trabajo", RAIZ / "logs"
 SALIDA = RAIZ / "Resultados/Entrega_3"
-ETAPAS = ("e1", "e2", "e3", "figuras", "verificar")
+ETAPAS = ("e1", "e2", "e3")
 
 
 def interprete(nombre, requisitos, propio):
@@ -35,14 +35,14 @@ def interprete(nombre, requisitos, propio):
     return str(py)
 
 
-def correr(etapa, comando):
+def correr(etapa, comando, env_extra=None):
     LOGS.mkdir(exist_ok=True)
     log = LOGS / f"{etapa}.log"
     t0 = time.time()
     print(f"▶ {etapa} …", flush=True)
     with log.open("w", encoding="utf-8") as f:
         r = subprocess.run([str(c) for c in comando], cwd=RAIZ, stdout=f, stderr=subprocess.STDOUT,
-                           env=dict(os.environ, PYTHONHASHSEED="42", MPLBACKEND="Agg"))
+                           env=dict(os.environ, PYTHONHASHSEED="42", MPLBACKEND="Agg", **(env_extra or {})))
     estado = "ok" if r.returncode == 0 else "FALLÓ"
     print(f"  {etapa}: {estado} en {time.time()-t0:.0f} s · {log.relative_to(RAIZ)}", flush=True)
     if r.returncode:
@@ -100,13 +100,13 @@ def main():
         shutil.copy(TRABAJO / "plan_e2_definitivo.json", plan)
 
     if "e3" in args.etapas:
+        # El notebook de la Entrega 3 contiene todo el código: programa, reglas, pedido urgente, plan corregido,
+        # cifras, figuras y verificación. Aquí se ejecuta completo recalculando todo (BDM_RECALCULAR=1).
         preparar_copia(TRABAJO / "e2/BdM_datos_abcc5842")
-        correr("etapa3_programa_y_plan_corregido", [py, "-m", "src.u4_ejecutar", "--plan", plan, "--trabajo", TRABAJO / "e2"])
-    if "figuras" in args.etapas:
-        correr("etapa4_figuras", [py, "-m", "src.u4_figuras"])
-    if "verificar" in args.etapas:
-        correr("etapa5_verificacion", [py, "-m", "src.verificar_programa"])
-        print((LOGS / "etapa5_verificacion.log").read_text(encoding="utf-8"))
+        correr("etapa3_entrega_final", [py, "src/ejecutar_notebook.py", "Codigo/CasodeEstudioE3.ipynb", TRABAJO / "e3"],
+               env_extra={"BDM_RAIZ": str(RAIZ), "BDM_RECALCULAR": "1"})
+        ejecutado = TRABAJO / "e3/CasodeEstudioE3_ejecutado.ipynb"
+        print(f"  notebook ejecutado: {ejecutado.relative_to(RAIZ)} · resultados en {SALIDA.relative_to(RAIZ)}")
 
 
 if __name__ == "__main__":
