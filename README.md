@@ -22,15 +22,16 @@ python main.py
 
 - Ejecuta en orden los notebooks de las tres entregas (`Codigo/`): calidad y pronóstico → plan → programa, plan corregido, figuras y verificación.
 - La primera vez crea dos entornos virtuales: `.venv` con `requirements.txt` y `.venv_e1` con `requirements-e1.txt`. La Entrega 1 necesita uno propio porque `statsforecast` exige SciPy < 1.16.
-- Deja un log por etapa en `logs/`.
-- La cadena completa tarda alrededor de una hora, porque la Entrega 2 resuelve varios modelos con su límite de tiempo.
+- **Encadena y propaga:** cada entrega usa lo que acaba de producir la anterior. Si cambia un dato crudo o un parámetro, el cambio llega hasta el plan corregido y se actualizan los archivos de `Resultados/`; si nada cambia, los resultados publicados se reproducen.
+- Deja un log por etapa en `logs/` y un resumen de la última corrida en `logs/resumen_cadena.csv`.
+- La cadena completa tarda alrededor de 45 minutos.
 
 | Para ejecutar… | Comando |
 |---|---|
 | Solo la Entrega 3, desde el plan publicado de la Entrega 2 | `python main.py --etapas e3` |
 | En Google Colab, sin entornos virtuales | `python main.py --sin-venv` |
 
-Los parámetros de la Entrega 3 se editan en `config/parametros_e3.json`. En todas las etapas se usa semilla 42 y un hilo en los solvers.
+Los parámetros de la Entrega 3 (calendarios, costos, malla de ATCS, pedido urgente, solver) se editan en `config/parametros_e3.json`. En todas las etapas se usa semilla 42 y un hilo en los solvers.
 
 ## Entregas
 
@@ -47,6 +48,7 @@ Trabajo-Bebidas-del-Maipo-SA/
 ├── main.py                        # Punto de entrada único (todas las entregas)
 ├── requirements.txt               # Entorno de las Entregas 2 y 3 (versiones fijadas)
 ├── requirements-e1.txt            # Entorno de la Entrega 1 (versiones fijadas)
+├── logs/                          # Registro de cada etapa de la cadena (log completo y resumen_cadena.csv)
 ├── config/
 │   └── parametros_e3.json         # Calendarios, costos y parámetros de la Entrega 3
 ├── src/                           # Dos ayudantes de main.py para ejecutar notebooks (ejecutar_notebook.py, exportar_e2.py)
@@ -91,11 +93,12 @@ Todo el código está en `Codigo/CasodeEstudioE3.ipynb`, ordenado como el enunci
 | 0–1 | Configuración, datos, preparaciones (CIP + formato), trabajos, calendario y verificador independiente |
 | A0 | Comparación de seis calendarios de turnos, calidad por turno y estado inicial de las líneas |
 | A1–A2 | Clasificación α\|β\|γ y modelo exacto (sucesor inmediato, Gurobi) |
-| A3 | Reglas de despacho (EDD, WSPT, ATCS, ATCS + inserción, campañas, orden de la Entrega 2) frente al modelo |
+| A3 | Reglas de despacho (EDD, WSPT, ATCS, ATCS + inserción, campañas, orden de la Entrega 2) frente al modelo; malla de parámetros de ATCS |
 | A4 | Carta Gantt (una fila por actividad) y horario del programa |
-| A5 | Pedido urgente del miércoles: reprogramación y costo de la interrupción |
+| A5 | Pedido urgente del miércoles: reprogramación, costo de la interrupción (envasado y mezcladora) y alternativa con inventario |
 | B1–B4 | Brecha de preparación, diagnóstico, corrección del modelo de la Entrega 2 (iterada) y costo de la desconexión |
-| C | Cifras de las tres quejas de la gerencia |
+| B5 | Cuánto de la desconexión se evita solo encadenando el orden de cada semana |
+| C | Cifras de las tres quejas de la gerencia y parte recuperable de calidad y merma |
 | Final | Figuras para la presentación y verificación de los programas publicados |
 
 Al inicio del notebook, el interruptor `RECALCULAR` elige entre dos modos:
@@ -107,8 +110,8 @@ Resultados principales (semana 12):
 
 - Programa óptimo: 15 pedidos a tiempo, 11,6 h de preparación y 5,0 h extra, CLP 1,69 MM.
 - La Entrega 2 suponía 6,6 h de preparación.
-- Con las preparaciones reales, el plan de la Entrega 2 cuesta CLP 11,98 MM más en 13 semanas.
-- El plan corregido recupera CLP 0,92 MM y deja todas las semanas ejecutables.
+- Con las preparaciones reales, el plan de la Entrega 2 cuesta CLP 11,20 MM más en 13 semanas; CLP 4,49 MM se evitan sin cambiar cantidades, solo encadenando el orden de cada semana.
+- El plan corregido presupuesta desde el inicio las horas extra de cada semana. Su menor costo (CLP 0,57 MM) es comparable a la tolerancia del solver.
 
 ---
 
@@ -166,7 +169,7 @@ La integridad de estos insumos se comprueba con su huella SHA-256 al inicio del 
 
 | Parámetro | Valor |
 |---|---|
-| Revisión de datos de la Entrega 2 | `abcc58420776bcce18b5bd094cda3b04e877854f` |
+| Datos de la Entrega 2 | Con `main.py`: `Datos_crudos/` y el traspaso recién generado. En Colab: revisión fija `abcc58420776bcce18b5bd094cda3b04e877854f` |
 | Semilla e hilos | 42 y 1 hilo en todos los solvers |
 | Plan base de la Entrega 2 | CBC 2.10.3 (PuLP 2.9.0), límite 900 s, brecha 0,5 % |
 | Corrida definitiva de la Entrega 2 | Gurobi 14.0.0, brecha 0,05 %, `WorkLimit` 1800 · CLP 1.008.966.137 |
