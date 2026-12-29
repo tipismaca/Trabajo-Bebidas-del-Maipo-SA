@@ -1,0 +1,16 @@
+indicador,valor
+exceso_L1_semanas_1_5_mL,2.467416666666666
+exceso_L1_semanas_6_10_mL,5.7197666666666676
+volver_L1_a_fase_I_clp_anio,7584878.581793909
+igualar_turnos_clp_anio,2200862.7895154413
+bajo_limite_si_se_centra_min_pct,0.10689130117883176
+bajo_limite_si_se_centra_max_pct,0.2841451911940338
+merma_L1_pct,1.9217357613328168
+merma_L2_pct,3.114575119791351
+semana_evento_L2,8.0
+merma_L2_semana_evento_pct,7.667161961367014
+merma_L2_sin_evento_pct,2.5971832888648723
+defectos_evento,258.0
+defectos_etiqueta_evento,168.0
+llevar_L2_a_L1_clp_anio,28666542.817657214
+llevar_L2_a_L1_sin_evento_clp_anio,16232483.721949102

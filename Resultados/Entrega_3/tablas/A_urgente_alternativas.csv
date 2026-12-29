@@ -1,0 +1,3 @@
+alternativa,costo_clp,horas_envasado_necesarias,horas_disponibles_semana_siguiente,cabe
+Entregar desde inventario y reponer esta misma semana,526366.3127147764,1.965994273253171,,True
+Entregar desde inventario y reponer la semana siguiente,560000.0,1.965994273253171,0.4661068383863096,False
