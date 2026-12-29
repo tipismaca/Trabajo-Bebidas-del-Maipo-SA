@@ -1,12 +1,12 @@
 {
   "corrida": "Gurobi · refinado desde CBC · semilla 42",
-  "generado_utc": "2026-12-29T04:40:02+00:00",
+  "generado_utc": "2026-12-29T08:15:50+00:00",
   "solver": "Gurobi",
   "estado": "Dentro de tolerancia",
   "objetivo_clp": 1008966136.53,
   "cota_inferior_clp": 1008491140.1157845,
   "brecha": 0.00047077538120318435,
-  "tiempo_s": 1089.4,
+  "tiempo_s": 978.5,
   "semilla": 42,
   "limite_s": 7200,
   "brecha_meta": 0.0005,
@@ -70,6 +70,6 @@
     "preparaciones_semana_12.csv": "ec0a846e280752a6e0226f6de01db40c0f8a97dac838777fa60b4af83145b119",
     "verificacion_semana_12.csv": "0cb6953df49bfb438d9eba195e44509a579f2a5555f722d7d50bbdafe8a4c7cc",
     "cambio_vs_tabla_C1_E2.csv": "a1434412232fa4df702f8a4ca892649b7c5dd3ebd00ed9289f1c7ad7acb72516",
-    "comparacion_cbc_vs_gurobi.csv": "ee86c3eda5853c1fbcabfc28e16996767c095fd1b9f999adebccd6f0b6f20ecd"
+    "comparacion_cbc_vs_gurobi.csv": "e4265753f996835b5dfffa4034f3772f6e2b041c3a8485e540a8ab893a194218"
   }
 }

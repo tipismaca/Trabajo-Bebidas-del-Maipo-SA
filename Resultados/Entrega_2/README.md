@@ -1,6 +1,6 @@
 # Resultados — Entrega 2 (planificación táctica, MIP de 13 semanas)
 
-Generado por `Codigo/CasodeEstudioE2.ipynb` el 2026-12-29 04:40 · revisión de datos `abcc584` · semilla 42.
+Generado por `Codigo/CasodeEstudioE2.ipynb` el 2026-12-29 08:16 · revisión de datos `abcc584` · semilla 42.
 
 ## Corrida definitiva
 
