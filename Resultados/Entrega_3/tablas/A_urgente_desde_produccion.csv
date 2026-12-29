@@ -1,0 +1,2 @@
+alternativa,cajas_pedido,cajas_envasadas_tras_llegada,alcanza,listo_antes_del_vencimiento,jarabe_adicional_semana_12_L,horas_extra_adicionales,costo_semanal_bajo_lo_planificado_clp,horas_L2_para_reponer,horas_L2_libres_semana_13,repone_en_semana_13
+Entregar desde la producción a bodega de la semana (respeta el lead time del jarabe),400,1685.818845617295,True,True,0.0,0.0,560000,1.965994273253171,0.4661068383863096,False
