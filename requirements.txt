@@ -2,7 +2,7 @@
 # Requerimientos — Trabajo Bebidas del Maipo S.A.
 # Entregas 2 y 3: plan táctico (MIP), secuenciamiento y cierre del ciclo
 #
-# Versiones fijadas según Resultados/Entrega_2/registro/configuracion.json,
+# Versiones fijadas según Resultados/Entrega_2/parte_c/configuracion.json,
 # es decir, las de la corrida que generó los resultados publicados.
 # Python recomendado: 3.13 (resultados obtenidos con Python 3.13.18 en Google Colab).
 #
