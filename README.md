@@ -22,7 +22,7 @@ python main.py
 
 - Ejecuta en orden los notebooks de las tres entregas (`Codigo/`): calidad y pronóstico → plan → programa, plan corregido, figuras y verificación.
 - La primera vez crea dos entornos virtuales: `.venv` con `requirements.txt` y `.venv_e1` con `requirements-e1.txt`. La Entrega 1 necesita uno propio porque `statsforecast` exige SciPy < 1.16.
-- **Encadena y propaga:** cada entrega usa lo que acaba de producir la anterior. Si cambia un dato crudo o un parámetro, el cambio llega hasta el plan corregido y se actualizan los archivos de `Resultados/`; si nada cambia, los resultados publicados se reproducen.
+- **Encadena y propaga:** cada entrega usa lo que acaba de producir la anterior. Si cambia un dato crudo o un parámetro, el cambio llega hasta el plan corregido y se actualizan las tablas de la Entrega 1, el plan y la ficha de la Entrega 2 (`parte_c`) y todos los resultados de la Entrega 3. Las tablas `parte_a` y `parte_b` de la Entrega 2 se actualizan desde su notebook; si nada cambia, los resultados publicados se reproducen.
 - Deja un log por etapa en `logs/` y un resumen de la última corrida en `logs/resumen_cadena.csv`.
 - La cadena completa tarda alrededor de 45 minutos.
 
@@ -174,7 +174,7 @@ La integridad de estos insumos se comprueba con su huella SHA-256 al inicio del 
 | Plan base de la Entrega 2 | CBC 2.10.3 (PuLP 2.9.0), límite 900 s, brecha 0,5 % |
 | Corrida definitiva de la Entrega 2 | Gurobi 14.0.0, brecha 0,05 %, `WorkLimit` 1800 · CLP 1.008.966.137 |
 | Programa de la semana 12 (Entrega 3) | Gurobi 14.0.0, brecha 0 % |
-| Plan corregido (Entrega 3) | Gurobi 14.0.0, brecha 0,05 %, iterado hasta que las 13 semanas son ejecutables |
+| Plan corregido (Entrega 3) | Gurobi 14.0.0, brecha 0,05 %, iterado hasta que ninguna semana necesita más horas extra de las presupuestadas |
 | Python | 3.13 |
 
 Cada corrida de la Entrega 2 queda registrada en `Resultados/Entrega_2/parte_c/registro_corridas.csv` (estado, objetivo, cota, brecha y tiempo), con su log en `parte_c/logs/`. Las corridas de la Entrega 3 dejan su log en `Resultados/Entrega_3/logs/`.
