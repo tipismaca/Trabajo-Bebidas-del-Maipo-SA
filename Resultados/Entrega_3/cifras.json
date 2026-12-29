@@ -4,6 +4,7 @@
     "suma_wT": 0.0,
     "multa_clp": 0.0,
     "atrasadas": 0,
+    "atrasadas_reloj": 0,
     "horas_cip": 10.399999999999999,
     "horas_formato": 1.2000000000000015,
     "horas_prep": 11.6,
@@ -20,6 +21,7 @@
     "suma_wT": 0.0,
     "multa_clp": 0.0,
     "atrasadas": 0,
+    "atrasadas_reloj": 0,
     "horas_cip": 10.399999999999999,
     "horas_formato": 1.8000000000000025,
     "horas_prep": 12.200000000000001,
@@ -36,11 +38,12 @@
     "sobrellenado_clp_anio": 21146025.54899945,
     "merma_clp_anio": 98323467.5817021,
     "stock_seguridad_por_error_pronostico_clp_anio": 44900667.19982601,
-    "desconexion_horizonte_clp": 11977516.26241076,
-    "ahorro_corregir_horizonte_clp": 924582.5295016766
+    "desconexion_horizonte_clp": 11203116.26241076,
+    "ahorro_corregir_horizonte_clp": 566665.7300726175,
+    "desconexion_evitable_reordenando_clp": 4489580.739746213
   },
   "objetivo_e2": 1008966136.5333321,
-  "objetivo_corregido": 1016461747.2524569,
-  "brecha_solver_corregido": 0.0004999631339928107,
+  "objetivo_corregido": 1016312291.6391426,
+  "brecha_solver_corregido": 0.0004998225150288749,
   "verificador_e2_fallas": []
 }
